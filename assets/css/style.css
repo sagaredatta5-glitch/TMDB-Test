@@ -1,0 +1,50 @@
+*{
+	padding:0;
+	margin:0;
+}
+body{
+	background-image:url("https://cdn.kinocheck.com/i/fviyg44xlx.jpg ");
+}
+
+
+.moviescard{
+	overflow:hidden;
+	height:300px;
+	position:relative;
+}
+.moviescard img{
+	height:100%;
+	width:100%;
+	object-fit:cover;
+	
+}
+.title-info{
+	left:0;
+	bottom:0;
+	width:100%;
+	background-color:skyblue;
+	padding:10px;
+	color:pink;
+	position:absolute;
+}
+.overview{
+	position:absolute;
+	top:30%;
+	left:0;
+	height:70%;
+	width:100%;
+	background-color:white;
+	opacity:0;
+	transform:translateY(100%);
+	transition:all 0.5s linear;
+}
+.moviescard :is(:hover,:active,:focus) .overview{
+	transform:translateY(0);
+	opacity:0.5;
+}
+.overview h2{
+	overflow:hidden;
+	text-overflow:ellipsis;
+	white-space:nowrap;
+}
+
